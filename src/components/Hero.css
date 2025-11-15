@@ -1,0 +1,30 @@
+.hero {
+  background: linear-gradient(rgba(178, 223, 219, 0.8), rgba(178, 223, 219, 0.8)), url('../assets/xp.webp') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+  padding-top: 80px;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: var(--mint-dark);
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  font-size: 1.2rem;
+  padding: 15px 30px;
+}
